@@ -21,7 +21,7 @@
     "@semantic-release/git": "11.0.1",
     "conventional-changelog-conventionalcommits": "9.3.1",
     "husky": "9.1.7",
-    "kenkeep": "1.19.4",
+    "kenkeep": "1.20.1",
     "semantic-release": "25.0.9"
   }
 }
